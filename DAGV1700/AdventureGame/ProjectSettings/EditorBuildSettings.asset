@@ -27,6 +27,9 @@ EditorBuildSettings:
     path: Assets/CWScenesFolder/MainScene.unity
     guid: 6a2a77fb1e1c87f468f44f5d8f2262c2
   - enabled: 1
+    path: Assets/CWScenesFolder/WitchGame/MainMenuScreen.unity
+    guid: 3fb27ebd9ad76591b894c8c2ecce9141
+  - enabled: 1
     path: Assets/CWScenesFolder/WitchGame/WitchGameMainScene.unity
     guid: a52583334bdd86241af458310530dabc
   - enabled: 1
